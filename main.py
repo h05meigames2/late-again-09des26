@@ -4,6 +4,10 @@
 Deterministic, dependency-free, no network. Writes exactly one line
 (the excuse) to /output/entry.txt and asserts the platform gate
 internally: UTF-8, a single line, 1-140 characters, not whitespace-only.
+
+The line works because it blames the alarms instead of the person:
+the tools meant to prevent lateness are the ones that failed, which
+is why the excuse sounds both funny and oddly plausible.
 """
 
 import os
